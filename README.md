@@ -1,4 +1,4 @@
-# Tauqueer Ahmed Patel — Personal Portfolio
+# Tauqueerahmed Patel — Personal Portfolio
 
 A responsive one-page developer portfolio built with semantic HTML5, CSS Flexbox/Grid and vanilla JavaScript, following the InternCircle Project 01 learner guide.
 
